@@ -1,0 +1,1 @@
+to run the python script you need to go to powershell, do cd location_of_folder and then do python normal_file.py --build
